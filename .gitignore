@@ -1,0 +1,15 @@
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.pdb
+*.log
+build/
+temp/
+__pycache__/
+.venv/
+.env
+.vscode/
+.DS_Store
+Thumbs.db
